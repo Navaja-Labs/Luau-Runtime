@@ -2,7 +2,7 @@
 
 **A fan-made Luau runtime and Roblox-like simulation environment.**
 
-Luau Runtime is a project developed by Fan-Made Organization (FMO). It provides a custom simulation layer built around the Luau interpreter, with systems inspired by Roblox, including Instances, Services, Signals, Tasks, Physics, Collision, Script Management, and more.
+Luau Runtime is a project developed by Navaja Labs. It provides a custom simulation layer built around the Luau interpreter, with systems inspired by Roblox, including Instances, Services, Signals, Tasks, Physics, Collision, Script Management, and more.
 
 > **Project status:** The `Runtime` branch contains the integrated UPDATE 2.x–3.0 systems, including memory/resource management, dependency analysis, profiling, scheduler observation, health monitoring, diagnostics, benchmarking, and bounded stress scenarios. The Super Test currently contains 370 declared checks. Always use the final test report and CI status as the verification source of truth.
 
@@ -426,7 +426,7 @@ You should now have the project folder on your computer.
 ### Option B — Clone with Git
 
 ```bash
-git clone -b Runtime https://github.com/Fan-Made-Organization/Luau-Runtime.git
+git clone -b Runtime https://github.com/Navaja-Labs/Luau-Runtime.git
 ```
 
 Enter the project directory:
@@ -698,7 +698,7 @@ Ahora tendrás la carpeta del proyecto en tu computadora.
 ### Opción B — Clonar con Git
 
 ```bash
-git clone -b Runtime https://github.com/Fan-Made-Organization/Luau-Runtime.git
+git clone -b Runtime https://github.com/Navaja-Labs/Luau-Runtime.git
 ```
 
 Entra en la carpeta:
@@ -948,7 +948,7 @@ Agora você terá a pasta do projeto no seu computador.
 ### Opção B — Clonar com Git
 
 ```bash
-git clone -b Runtime https://github.com/Fan-Made-Organization/Luau-Runtime.git
+git clone -b Runtime https://github.com/Navaja-Labs/Luau-Runtime.git
 ```
 
 Entre na pasta:
@@ -1036,7 +1036,7 @@ Check the repository for the project's license and usage terms.
 
 ## Developed by
 
-**Fan-Made Organization (FMO)**
+**Navaja Labs**
 
 Luau Runtime — UPDATE 2.0
 
