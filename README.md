@@ -37,7 +37,7 @@ The `Game` facade exposes common entry points, and runtime statistics now includ
 - The UPDATE 1.2 hardening suite passed 158/158 tests in GitHub Actions before merging into `Runtime`.
 - UPDATE 1.3 adds `RuntimeProfiler`, integrated with `Game` and runtime statistics. It supports named timing scopes, callback measurements, bounded samples, sorted reports, and profile lifecycle controls.
 
-## FMO Script GUI Simulator (interactive prototype)
+## Luau Runtime Script GUI Simulator (interactive prototype)
 
 The desktop simulator renders GUI trees created by Luau scripts using the simulated Instance
 classes. It is a local compatibility/simulation tool, not a Roblox client or executor.
